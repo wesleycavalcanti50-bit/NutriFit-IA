@@ -1,0 +1,169 @@
+
+:root {
+    --primary: __PRIMARY__;
+    --dark: __DARK__;
+    --accent: __ACCENT__;
+    --soft: __SOFT__;
+}
+
+/* FUNDO E ESTRUTURA PRINCIPAL */
+
+.stApp {
+    background: #f3f6fa;
+    color: #172439;
+}
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* MENU LATERAL */
+
+[data-testid="stSidebar"] {
+    background: var(--dark);
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] span {
+    color: #ffffff !important;
+}
+
+/* BANNER PRINCIPAL */
+
+.hero {
+    background: linear-gradient(
+        115deg,
+        var(--dark),
+        var(--primary)
+    );
+    color: white;
+    border-radius: 20px;
+    padding: 28px 34px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 25px #14283b12;
+}
+
+.hero small {
+    letter-spacing: 2px;
+    font-weight: 700;
+    opacity: 0.85;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    margin: 8px 0;
+}
+
+.hero p {
+    color: white;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* INDICADORES DO DASHBOARD */
+
+.kpi {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px;
+    min-height: 105px;
+    border-top: 4px solid var(--accent);
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px #16253a08;
+}
+
+.kpi small {
+    display: block;
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.kpi strong {
+    display: block;
+    color: var(--primary);
+    font-size: 1.65rem;
+    margin-top: 9px;
+}
+
+/* CONTAINERS E FORMULARIOS */
+
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stForm"] {
+    background: white;
+    border-radius: 16px !important;
+    border-color: #e2e8f0 !important;
+}
+
+/* BOTOES */
+
+.stButton button,
+.stDownloadButton button {
+    border-radius: 10px;
+    min-height: 42px;
+}
+
+button[kind="primary"],
+button[data-testid="stBaseButton-primary"],
+button[data-testid="stBaseButton-primaryFormSubmit"] {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: white !important;
+}
+
+/* ABAS DE NAVEGACAO */
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary) !important;
+}
+
+.stTabs [data-baseweb="tab-highlight"] {
+    background: var(--accent) !important;
+}
+
+/* CARDS DE EXERCICIOS */
+
+.exercise span {
+    display: inline-block;
+    background: var(--soft);
+    color: var(--primary);
+    padding: 5px 10px;
+    border-radius: 7px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.exercise h3 {
+    font-size: 1.2rem;
+    margin: 8px 0;
+}
+
+.exercise b {
+    color: var(--primary);
+}
+
+/* RESPONSIVIDADE PARA CELULAR */
+
+@media (max-width: 650px) {
+    .block-container {
+        padding: 1rem;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .kpi {
+        padding: 12px;
+        min-height: 80px;
+    }
+
+    .kpi strong {
+        font-size: 1.3rem;
+    }
+}
